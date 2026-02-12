@@ -4,6 +4,8 @@
 >
 > _MeidoGPT_
 
+Looking for hyprpaper version? It's [here - hyprwaifu](https://github.com/malanius/hyprwaifu)
+
 ## 🐾 Requirements
 
 - A Wayland compositor worthy of your setup, such as [Hyprland](https://hypr.land/) 💫
