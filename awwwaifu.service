@@ -1,0 +1,10 @@
+[Unit]
+Description=random awww wallpaper job
+
+[Service]
+Type=oneshot
+ExecStart=%h/.config/systemd/user/awwwaifu.sh
+
+[Install]
+WantedBy=multi-user.target
+

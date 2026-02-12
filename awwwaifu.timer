@@ -1,0 +1,10 @@
+[Unit]
+Description=random awww wallpaper
+
+[Timer]
+OnUnitActiveSec=15min
+OnBootSec=10s
+
+[Install]
+WantedBy=timers.target
+
