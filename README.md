@@ -4,7 +4,9 @@
 >
 > _MeidoGPT_
 
-Looking for hyprpaper version? It's [here - hyprwaifu](https://github.com/malanius/hyprwaifu)
+> [!IMPORTANT]
+> This project is archived and replaced by **[waywaifu](https://github.com/Malanius/waywaifu)**, which supports both awww and Hyprpaper (and detects which one you run).
+> To migrate: run `make uninstall` here, then follow the waywaifu README.
 
 ## 🐾 Requirements
 
