@@ -5,7 +5,7 @@ set -euo pipefail
 # Set to your wallpapers directory
 WALLPAPER_DIR="$HOME/Pictures/wallpapers/waifus"
 
-OMA_CURRENT_BACKGROUND_LINK="$HOME/.config/omarchy/current/background"
+OMA_CURRENT_BACKGROUND_LINK="$HOME/.local/state/omarchy/current/background"
 
 echo "Selecting random wallpaper from $WALLPAPER_DIR"
 image_path="$(fd . -e jpg -e jpeg -e jxl -e jpegxl -e png -e gif -e webp -e bmp -e svg "$WALLPAPER_DIR" | shuf -n 1)"
